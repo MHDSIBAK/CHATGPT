@@ -1,0 +1,18 @@
+portify-3d/
+│
+├── public/
+│   └── favicon.svg
+│
+├── src/
+│   ├── components/
+│   │   └── Scene3D.jsx
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── styles.css
+│
+├── index.html
+├── package.json
+├── README.md
+├── LICENSE
+└── .gitignore
